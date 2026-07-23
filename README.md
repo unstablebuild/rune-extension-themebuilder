@@ -5,6 +5,8 @@ in Rune's ANSI palette. It opens as a centered floating window and uses Rich
 for its live code preview, color table, RGB controls, swatches, and generated
 configuration preview.
 
+![Rune Theme Builder](assets/theme-builder.png)
+
 ## Features
 
 - Live sample file on the left, rendered with the palette you are editing.
