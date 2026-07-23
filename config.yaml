@@ -1,0 +1,7 @@
+requirements:
+  - python
+
+extensions:
+  themebuilder:
+    path: '$RUNE_DATADIR/lib/$RUNE_PKG_ID/main.py'
+    config: {}
